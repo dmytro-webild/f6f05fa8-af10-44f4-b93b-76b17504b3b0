@@ -60,7 +60,7 @@ export default function Layout() {
           title: "Location",
           items: [
             {
-              label: "123 Auto Lane, City",
+              label: "10050 Arlington Ave Riverside, CA 92503",
             },
             {
               label: "Mon-Fri: 8am-6pm",
