@@ -18,7 +18,7 @@ export default function HeroSection(): React.JSX.Element {
             href: "#contact",
           }}
         secondaryButton={{"href":"tel:9518779997","text":"Call Now"}}
-        imageSrc="https://picsum.photos/seed/2140246568/1200/800"
+        imageSrc="https://picsum.photos/seed/637075813/1200/800"
         textAnimation="slide-up"
       />
         </SectionErrorBoundary>
