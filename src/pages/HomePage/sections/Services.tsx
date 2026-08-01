@@ -10,55 +10,12 @@ export default function ServicesSection(): React.JSX.Element {
     <div id="services" data-section="services">
         <SectionErrorBoundary name="services">
               <FeaturesRevealCardsBento
-          tag="Our Expertise"
-          title="Full-Service Auto Care"
-          description="Comprehensive maintenance and repair services handled with precision and integrity."
-          items={[
-            {
-              title: "Oil Changes",
-              description: "Quick, clean oil changes using high-quality synthetic oils for your engine's longevity.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-tools-mechanic_23-2148557978.jpg",
-            },
-            {
-              title: "Brake Service",
-              description: "Expert brake pad replacement and rotor resurfacing to ensure your safety on the road.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/different-car-accessories-arrangement_23-2149030402.jpg",
-            },
-            {
-              title: "Diagnostics",
-              description: "State-of-the-art diagnostic testing to identify and resolve performance issues quickly.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/gear-icon-front-side_187299-39461.jpg",
-            },
-            {
-              title: "A/C Repair",
-              description: "Stay cool with our professional climate control repair and refrigerant recharge services.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/seasoned-mechanic-removing-layer-dirt-from-blower-fan-prevent-damaging-ventilation-system-adept-repairman-cleaning-hvac-system-parts-stop-risk-overheating-close-up_482257-67998.jpg",
-            },
-            {
-              title: "Suspension Work",
-              description: "Handling tune-ups for smooth driving, keeping your vehicle stable and secure.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-hydraulic-elements_23-2149333336.jpg",
-            },
-            {
-              title: "Timing Belts",
-              description: "Reliable timing belt replacements to prevent costly engine failure for your vehicle.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/urban-transport-concept_23-2148996486.jpg",
-            },
-            {
-              title: "Spark Plugs",
-              description: "Precision spark plug replacement for optimized fuel efficiency and engine power.",
-              href: "#",
-              imageSrc: "http://img.b2bpic.net/free-photo/hands-mechanic-servicing-car_1170-1272.jpg",
-            },
-          ]}
-          textAnimation="slide-up"
-        />
+        tag="Our Expertise"
+        title="Full-Service Auto Care"
+        description="Comprehensive maintenance and repair services handled with precision and integrity."
+        items={[{"title":"Oil Changes","imageSrc":"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?q=80&w=2000&auto=format&fit=crop","href":"#","description":"Quick, clean oil changes using high-quality synthetic oils for your engine's longevity."},{"imageSrc":"http://img.b2bpic.net/free-photo/different-car-accessories-arrangement_23-2149030402.jpg","title":"Brake Service","href":"#","description":"Expert brake pad replacement and rotor resurfacing to ensure your safety on the road."},{"title":"Diagnostics","imageSrc":"https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=2000&auto=format&fit=crop","href":"#","description":"State-of-the-art diagnostic testing to identify and resolve performance issues quickly."},{"imageSrc":"http://img.b2bpic.net/free-photo/seasoned-mechanic-removing-layer-dirt-from-blower-fan-prevent-damaging-ventilation-system-adept-repairman-cleaning-hvac-system-parts-stop-risk-overheating-close-up_482257-67998.jpg","title":"A/C Repair","description":"Stay cool with our professional climate control repair and refrigerant recharge services.","href":"#"},{"title":"Suspension Work","href":"#","description":"Handling tune-ups for smooth driving, keeping your vehicle stable and secure.","imageSrc":"http://img.b2bpic.net/free-photo/3d-rendering-hydraulic-elements_23-2149333336.jpg"},{"imageSrc":"http://img.b2bpic.net/free-photo/urban-transport-concept_23-2148996486.jpg","title":"Timing Belts","description":"Reliable timing belt replacements to prevent costly engine failure for your vehicle.","href":"#"},{"href":"#","imageSrc":"http://img.b2bpic.net/free-photo/hands-mechanic-servicing-car_1170-1272.jpg","description":"Precision spark plug replacement for optimized fuel efficiency and engine power.","title":"Spark Plugs"}]}
+        textAnimation="slide-up"
+      />
         </SectionErrorBoundary>
       </div>
   );
